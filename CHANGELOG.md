@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Channels (with its trademark notice)
@@ -29,6 +31,7 @@ the notes of the version's GitHub Release.
   free and used disk) and up to ten Channels apps (playback, title, mute,
   channel, channel name, channel up / down), on the local network, no account.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-channels-dvr/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-channels-dvr/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-channels-dvr/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-channels-dvr/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-channels-dvr/releases/tag/v0.1.1
