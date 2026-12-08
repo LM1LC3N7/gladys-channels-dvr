@@ -71,6 +71,7 @@ to date at the end of every milestone.
 - **No reference code ported**: written from the official documentation;
   `THIRD_PARTY_NOTICES.md` says so.
 - **Rate**: changed values only; held back past 250 states a minute.
+- 2026-12-08 — Logo: permitted; no logo clause found; logo https://getchannels.com/a/images/channels-logo.svg (site header); holder Fancy Bits, LLC read in https://getchannels.com/privacy.
 
 ## Next patch
 

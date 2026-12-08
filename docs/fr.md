@@ -129,3 +129,5 @@ ignorées.
 - Un numéro de chaîne qu'un nombre de Gladys ne peut pas écrire exactement
   (`12.10`) n'est pas publié comme _Chaîne_ (son nom l'est) ; régler `12.1`
   dessus est envoyé, jamais pris pour fait.
+
+Channels et son logo sont des marques de Fancy Bits, LLC. Cette intégration est non officielle, sans lien avec Fancy Bits, LLC ni approuvée par Fancy Bits, LLC.

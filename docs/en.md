@@ -118,3 +118,5 @@ not answer and why, and which entries of the configuration were ignored.
 - A channel number a Gladys number cannot write exactly (`12.10`) is not
   published as _Channel_ (its name is); tuning `12.1` on it is sent, never
   taken for done.
+
+Channels and its logo are trademarks of Fancy Bits, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fancy Bits, LLC.

@@ -13,8 +13,7 @@ The disk space (`GET /dvr`, `disk.free` / `disk.total` / `disk.used`) is not
 in those pages: its shape comes from a how-to of the Channels community
 forum (a Home Assistant `rest` sensor), no code taken.
 
-Channels and Channels DVR are trademarks of Fancy Bits, LLC. This integration
-is unofficial and not affiliated with Fancy Bits.
-
 The only runtime dependency, `@gladysassistant/integration-sdk`, is
 Apache-2.0 and installed by npm.
+
+Channels and its logo are trademarks of Fancy Bits, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fancy Bits, LLC.
